@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Offer Page</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      background-color: #17212C;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      gap: 60px;
+      padding: 40px 20px;
+    }
+
+    .video-item {
+      text-align: center;
+      width: 100%;
+      max-width: 500px;
+    }
+
+    video {
+      width: 100%;
+      height: auto;           /* original aspect ratio bilkul safe */
+      max-height: 80vh;
+      display: block;
+      border: none;
+      outline: none;
+      box-shadow: none;
+    }
+
+    .price {
+      margin-top: 20px;
+      font-size: 3.5rem;
+      font-weight: bold;
+      color: #00ff88;
+    }
+
+    .old-price {
+      font-size: 1.8rem;
+      color: #666;
+      text-decoration: line-through;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Pehla video (uper) -->
+  <div class="video-item">
+    <video autoplay muted loop playsinline>
+      <source src="assets/video1.mp4" type="video/mp4">
+    </video>
+    <div class="old-price">₹999</div>
+    <div class="price">₹249</div>
+  </div>
+
+  <!-- Dusra video (niche) -->
+  <div class="video-item">
+    <video autoplay muted loop playsinline>
+      <source src="assets/video2.mp4" type="video/mp4">
+    </video>
+    <div class="old-price">₹799</div>
+    <div class="price">₹249</div>
+  </div>
+
+</body>
+</html>
